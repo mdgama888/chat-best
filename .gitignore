@@ -1,0 +1,11 @@
+build/
+.dart_tool/
+.packages
+pubspec.lock
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+.DS_Store
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+.env

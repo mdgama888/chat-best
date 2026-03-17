@@ -1,0 +1,90 @@
+name: aqua
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Иконки
+  cupertino_icons: ^1.0.8
+  
+  # AI
+  google_generative_ai: ^0.4.7
+  
+  # Для работы с изображениями
+  image_picker: ^1.0.4
+  
+  # Для шаринга
+  share_plus: ^7.2.1
+  
+  # Для файлов
+  file_picker: ^8.0.0+1
+  
+  # Для анимаций
+  lottie: ^3.1.0
+  
+  # Для хранения
+  shared_preferences: ^2.2.2
+  
+  # Для кэширования
+  cached_network_image: ^3.3.1
+  
+  # Для свайпов
+  flutter_slidable: ^3.1.2
+  
+  # Для шрифтов
+  google_fonts: ^6.1.0
+  
+  # Разрешения
+  permission_handler: ^11.3.1
+  
+  # Нативные звонки
+  flutter_callkit_incoming: ^2.1.0
+
+  # 👇 ВИДЕОЗВОНКИ
+  videosdk: ^2.1.1
+
+  # 👇 FIREBASE ДЛЯ ОБЛАЧНОГО ФУНКЦИОНАЛА
+  firebase_core: ^3.12.0
+  firebase_auth: ^5.5.0
+  cloud_firestore: ^5.6.0
+
+  # 👇 ДЛЯ КОРРЕКТНОЙ РАБОТЫ ГОЛОСОВЫХ СООБЩЕНИЙ
+  audio_session: ^0.1.21
+
+  # 👇 ДОБАВЛЯЕМ НОВЫЕ ЗАВИСИМОСТИ ДЛЯ КОНТАКТОВ
+  # contacts_service: ^0.6.3 - ЗАМЕНЯЕМ НА:
+  flutter_contacts: ^1.1.9+2  # 👈 АКТУАЛЬНАЯ ВЕРСИЯ
+
+dependency_overrides:
+  webrtc_interface: 1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # assets:
+  #   - assets/images/
+  #   - assets/animations/
+  
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Italic.ttf
+          style: italic
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: fonts/Roboto-BoldItalic.ttf
+          weight: 700
+          style: italic
